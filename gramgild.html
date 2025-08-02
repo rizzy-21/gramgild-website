@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GramGild</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #dfe9f3, #ffffff);
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    nav {
+      background: #34495e;
+      padding: 10px;
+      animation: slideDown 1s ease-in-out;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 18px;
+      background: #2c3e50;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    nav a:hover {
+      background-color: #1abc9c;
+      transform: scale(1.05);
+      color: #fff;
+    }
+    section {
+      padding: 40px 20px;
+      opacity: 0;
+      animation: fadeInUp 1s ease-in-out forwards;
+      animation-delay: 0.3s;
+    }
+    section div.gallery img {
+      width: 200px;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      transition: transform 0.4s ease;
+    }
+    section div.gallery img:hover {
+      transform: scale(1.05);
+    }
+    .home, .about, .services, .contact, .boosts, .pricing, .influencers, .extra {
+      background: white;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .home {
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .home h2 {
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      animation: pulse 2s infinite;
+    }
+    .home p {
+      font-size: 1.3rem;
+      max-width: 700px;
+      margin-bottom: 20px;
+    }
+    .home::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('https://www.transparenttextures.com/patterns/diagmonds-light.png');
+      opacity: 0.2;
+      z-index: 0;
+    }
+    .cta-button {
+      background-color: #ffffff;
+      color: #ff6f61;
+      border: none;
+      padding: 12px 24px;
+      font-size: 1rem;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+      z-index: 1;
+    }
+    .cta-button:hover {
+      background-color: #ff6f61;
+      color: #fff;
+      transform: scale(1.05);
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to GramGild</h1>
+    <p>Your colorful path to business excellence</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#boosts">Boost Previews</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#influencers">Influencer Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home" class="home">
+    <video autoplay muted loop playsinline style="position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:0.3;">
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-social-media-like-counter-4589-large.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div style="position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; padding: 60px 20px;">
+    <h2>Welcome to GramGild</h2>
+    <p>We bring color, growth, and attention to your digital presence. Let your brand rise with strategic influence and smart promotions.</p>
+    <button class="cta-button" onclick="window.location.href='#services'">Explore Services</button>
+      </div>
+  </section>
+
+  <section id="about" class="about">
+  <h2>About Us</h2>
+  <p><strong>Who We Are:</strong> GramGild is a passionate and creative digital agency focused on helping individuals, influencers, and businesses shine online.</p>
+  <p><strong>What We Do:</strong> From strategic marketing to boosting your social media presence, we use innovative tools to grow your brand with impact and flair.</p>
+  <p><strong>Our Vision:</strong> To empower your brand with real results — more reach, more engagement, and more visibility in the digital world.</p>
+</section>
+
+<section id="services" class="services">
+  <h2>Our Services</h2>
+  <p><strong>Social Media Management</strong>: We can boost all your social media platforms including Instagram, YouTube, Facebook, and more. Let us grow your digital presence with real engagement and targeted reach.</p>
+</section>
+
+<section id="boosts" class="boosts">
+  <h2>Instagram & YouTube Boost Previews</h2>
+  <div class="gallery">
+    <img src="https://via.placeholder.com/200?text=IG+Followers+Boost" alt="Instagram Followers Boost">
+    <img src="https://via.placeholder.com/200?text=IG+Likes+Boost" alt="Instagram Likes Boost">
+    <img src="https://via.placeholder.com/200?text=YT+Likes+Boost" alt="YouTube Likes Boost">
+    <img src="https://via.placeholder.com/200?text=YT+Subscribers+Boost" alt="YouTube Subscribers Boost">
+  </div>
+</section>
+
+<section id="pricing" class="pricing">
+  <h2>Pricing</h2>
+  <ul>
+    <li>Instagram Likes (1K) - ₹200</li>
+    <li>Instagram Followers (1K) - ₹600</li>
+    <li>YouTube Subscribers (1K) - ₹1500</li>
+    <li>YouTube Likes (1K) - ₹1000</li>
+  </ul>
+</section>
+
+<section id="influencers" class="influencers">
+  <h2>Influencer Gallery</h2>
+  <p>Some of our clients whose likes and followers we’ve helped boost:</p>
+  <div class="gallery">
+    <img src="https://www.instagram.com/mitalimalyan/" alt="Instagram Influencer">
+    <img src="https://via.placeholder.com/200?text=YT+Creator+1" alt="YouTube Influencer">
+    <img src="https://www.instagram.com/dayaema/+2" 
+      alt="Instagram Influencer">
+    <img src="https://via.placeholder.com/200?text=YT+Creator+2" alt="YouTube Influencer">
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>Email: rt9630@gmail.com</p>
+  <p>Phone: +91 8793620063</p>
+  <p>Follow us on social media for updates and insights!</p>
+</section>
+
+<footer>
+  <p>&copy; 2025 GramGild. All rights reserved.</p>
+</footer>
